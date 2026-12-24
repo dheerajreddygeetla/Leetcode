@@ -277,6 +277,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0901-online-stock-span) |
 ## Linked List
 |  |
 | ------- |
@@ -286,11 +287,17 @@
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
