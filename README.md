@@ -91,6 +91,7 @@
 | [0048-rotate-image](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0509-fibonacci-number) |
 | [1323-maximum-69-number](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/1323-maximum-69-number) |
 | [1927-sum-game](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/1927-sum-game) |
@@ -300,4 +301,8 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0901-online-stock-span) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/dheerajreddygeetla/MedCore-EHR/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
